@@ -1,0 +1,12 @@
+{
+	"name": "py-module-0",
+	"version": "1.0",
+	"factorio_version": "2.0",
+	"title": "Pyanodons Module 0s",
+	"author": "WeNdKa",
+	"description": "Mod adding t0 modules to the pyanodons modpack",
+	"dependencies": [
+	"base >= 2.0",
+	"pyalternativeenergy >= 3.1.34"
+	]
+}
